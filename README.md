@@ -10,11 +10,6 @@ AntiTrend is a browser extension for Chrome and Safari on macOS that filters unw
 
 Available on Chrome Web Store and Mac App Store.
 
-🚀 **263 confirmed installs as of August 28, 2026**
-
-- Chrome: 261
-- Safari for macOS: 2
-
 🧩 [Install for Chrome](https://chromewebstore.google.com/detail/antitrend-filter/idonkhogbeapeekaklegfnbcknbpbpin)
 
 🍎 [Install for Safari on macOS](https://apps.apple.com/us/app/antitrend-filter/id6781495490?mt=12)
@@ -23,11 +18,11 @@ No account required. Works instantly.
 
 ## Launch Status
 
-- Chrome Web Store: live (version 1.8.4)
-- Safari for macOS: live on the Mac App Store (version 1.0.1)
+- Chrome Web Store: live (version 1.8.6)
+- Safari for macOS: live on the Mac App Store (version 1.8.6)
 - Website: https://antitrend.org
 
-Chrome and Safari use separate public version numbers. Safari 1.0.1 contains the shared extension build 1.8.2 (build 2).
+Chrome and Safari are aligned on version 1.8.6.
 
 ## Current Product
 
@@ -38,14 +33,27 @@ AntiTrend currently lets users:
 - Control individual retailers within each category
 - Add custom domains
 - Add custom keywords
+- Save a seller as a Preferred Seller directly from Google Shopping results
+- Manage preferred and hidden sellers from the extension popup
 - Hide an individual Google Shopping seller directly from the results
-- Restore hidden sellers from the extension popup
+- Restore hidden sellers with “Show again”
 - See how many results were filtered from a search
 - Keep preferences locally in the browser
 
 AntiTrend does not require an account and does not collect personal browsing data.
 
 ## Recent Releases
+
+### Chrome + Safari 1.8.6
+
+### Preferred Sellers and Seller Management
+
+- Added a “Save seller” control to Google Shopping results
+- Added Preferred Sellers so favorite sellers remain visible
+- Added popup controls to add, remove, and manage preferred sellers
+- Improved management of both preferred and hidden sellers
+- Kept “Show again” available for restoring hidden sellers
+- Aligned the Chrome and Safari releases on version 1.8.6
 
 ### Chrome 1.8.4
 
