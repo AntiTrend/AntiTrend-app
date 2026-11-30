@@ -1,11 +1,9 @@
 # AntiTrend Privacy Policy
 
-AntiTrend does not collect, store, or transmit any personal data.
+AntiTrend Filter runs within Chrome and Safari, including Safari on iPhone. The extension does not collect personal data, track browsing activity, or collect analytics.
 
-All user settings (such as blocked domains and keywords) are stored locally in the user’s browser using the browser’s local extension storage.
+Your filter settings, custom domains and keywords, preferred sellers, and hidden sellers are stored using the browser’s extension storage API. Depending on your browser and account settings, the browser provider may synchronize these preferences across your devices. AntiTrend does not receive these preferences or your browsing activity on its own servers.
 
-AntiTrend does not track browsing activity, collect analytics, or send any information to external servers.
-
-The extension operates entirely within the user’s browser.
+If you voluntarily submit feedback through our Google Forms survey or contact us by email, we receive the information you choose to share. Google Forms is operated by Google and is subject to its privacy policy. Please avoid including sensitive information in feedback.
 
 For support, questions, or feedback, email antitrendapp@gmail.com or visit https://antitrend.org.
