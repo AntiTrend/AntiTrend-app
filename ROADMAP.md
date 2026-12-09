@@ -2,7 +2,7 @@
 
 AntiTrend gives people direct control over which retailers and shopping results appear in Google Search and Google Shopping.
 
-Chrome and Safari for macOS are live. The iPhone Safari extension is in internal TestFlight testing as of November 2026.
+Chrome and Safari for macOS are live. Safari for iPhone and Firefox for Android have been tested and submitted for store review.
 
 ## Product principles
 - User-controlled > algorithm-controlled
@@ -20,7 +20,7 @@ Chrome and Safari for macOS are live. The iPhone Safari extension is in internal
 - [x] Browser-managed preferences; no AntiTrend account required
 - [x] Public website and store listings
 
-## Now: iPhone launch
+## Now: Mobile releases
 - [x] iPhone Safari extension and activation flow
 - [x] Internal TestFlight distribution and real-device testing
 - [x] Mobile filtering, seller preferences, and restoration tested
@@ -28,7 +28,11 @@ Chrome and Safari for macOS are live. The iPhone Safari extension is in internal
 - [x] Simplified iPhone beta with 31 ultra-fast and fast-fashion brands, plus custom filters and seller controls
 - [x] Quick feedback survey and updated privacy wording
 - [ ] Final regression testing and App Store listing screenshots
-- [ ] Public iPhone App Store review and release
+- [x] Submit Safari for iPhone to Apple for App Store review
+- [ ] Complete Apple review and release Safari for iPhone
+- [x] Test Firefox for Android on the Android emulator
+- [x] Submit Firefox for Android for public listing on Firefox Add-ons
+- [ ] Complete Mozilla review and publish the Firefox Add-ons listing
 
 ## Next: Reliability and easier rule management
 - [ ] Continue testing against Google Search and Google Shopping changes

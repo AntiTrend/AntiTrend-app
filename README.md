@@ -20,6 +20,8 @@ No account required. Works instantly.
 
 - Chrome Web Store: live (version 1.8.6)
 - Safari for macOS: live on the Mac App Store (version 1.8.6)
+- Safari for iPhone: submitted to the App Store and awaiting review
+- Firefox for Android: tested on Android and awaiting public listing review on Firefox Add-ons
 - Website: https://antitrend.org
 
 Chrome and Safari are aligned on version 1.8.6.
