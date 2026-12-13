@@ -1,6 +1,6 @@
 # AntiTrend
 
-AntiTrend is a browser extension for Chrome and Safari on macOS that filters unwanted retailers and sponsored shopping results from Google Search and Google Shopping.
+AntiTrend is a browser extension for Chrome, Firefox, and Safari on macOS that filters unwanted retailers and sponsored shopping results from Google Search and Google Shopping.
 
 **Search the internet on your terms.**
 
@@ -8,11 +8,13 @@ AntiTrend is a browser extension for Chrome and Safari on macOS that filters unw
 
 🌐 Website: https://antitrend.org
 
-Available on Chrome Web Store and Mac App Store.
+Available on the Chrome Web Store, Firefox Add-ons, and the Mac App Store.
 
 🧩 [Install for Chrome](https://chromewebstore.google.com/detail/antitrend-filter/idonkhogbeapeekaklegfnbcknbpbpin)
 
 🍎 [Install for Safari on macOS](https://apps.apple.com/us/app/antitrend-filter/id6781495490?mt=12)
+
+🦊 [Install for Firefox](https://addons.mozilla.org/en-US/firefox/addon/antitrend-filter/)
 
 No account required. Works instantly.
 
@@ -21,7 +23,7 @@ No account required. Works instantly.
 - Chrome Web Store: live (version 1.8.6)
 - Safari for macOS: live on the Mac App Store (version 1.8.6)
 - Safari for iPhone: submitted to the App Store and awaiting review
-- Firefox for Android: tested on Android and awaiting public listing review on Firefox Add-ons
+- Firefox: live on [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/antitrend-filter/) (version 1.8.11)
 - Website: https://antitrend.org
 
 Chrome and Safari are aligned on version 1.8.6.
@@ -45,6 +47,11 @@ AntiTrend currently lets users:
 AntiTrend does not require an account and does not collect personal browsing data.
 
 ## Recent Releases
+
+### Firefox 1.8.11
+
+- Keeps Save and Hide accessible when product previews expand in desktop Firefox
+- Restores hidden sellers with Show again without refreshing Google Shopping
 
 ### Chrome + Safari 1.8.6
 

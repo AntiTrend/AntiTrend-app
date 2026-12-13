@@ -2,7 +2,7 @@
 
 AntiTrend gives people direct control over which retailers and shopping results appear in Google Search and Google Shopping.
 
-Chrome and Safari for macOS are live. Safari for iPhone and Firefox for Android have been tested and submitted for store review.
+Chrome, Firefox, and Safari for macOS are live. Safari for iPhone is awaiting App Store review.
 
 ## Product principles
 - User-controlled > algorithm-controlled
@@ -32,7 +32,7 @@ Chrome and Safari for macOS are live. Safari for iPhone and Firefox for Android 
 - [ ] Complete Apple review and release Safari for iPhone
 - [x] Test Firefox for Android on the Android emulator
 - [x] Submit Firefox for Android for public listing on Firefox Add-ons
-- [ ] Complete Mozilla review and publish the Firefox Add-ons listing
+- [x] Complete Mozilla review and publish [Firefox 1.8.11 on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/antitrend-filter/)
 
 ## Next: Reliability and easier rule management
 - [ ] Continue testing against Google Search and Google Shopping changes
