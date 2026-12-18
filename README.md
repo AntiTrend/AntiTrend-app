@@ -16,13 +16,15 @@ Available on the Chrome Web Store, Firefox Add-ons, and the Mac App Store.
 
 🦊 [Install for Firefox](https://addons.mozilla.org/en-US/firefox/addon/antitrend-filter/)
 
+📱 [Install for iPhone](https://apps.apple.com/us/app/antitrend-filter/id6781495490)
+
 No account required. Works instantly.
 
 ## Launch Status
 
 - Chrome Web Store: live (version 1.8.6)
 - Safari for macOS: live on the Mac App Store (version 1.8.6)
-- Safari for iPhone: submitted to the App Store and awaiting review
+- Safari for iPhone: live on the [App Store](https://apps.apple.com/us/app/antitrend-filter/id6781495490) (version 1.8.6)
 - Firefox: live on [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/antitrend-filter/) (version 1.8.11)
 - Website: https://antitrend.org
 
