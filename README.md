@@ -1,6 +1,6 @@
 # AntiTrend
 
-AntiTrend is a browser extension for Chrome, Firefox, and Safari on macOS that filters unwanted retailers and sponsored shopping results from Google Search and Google Shopping.
+AntiTrend is a browser extension for Chrome, Firefox, and Safari on iPhone and macOS that filters unwanted retailers and sponsored shopping results from Google Search and Google Shopping.
 
 **Search the internet on your terms.**
 
@@ -8,7 +8,7 @@ AntiTrend is a browser extension for Chrome, Firefox, and Safari on macOS that f
 
 🌐 Website: https://antitrend.org
 
-Available on the Chrome Web Store, Firefox Add-ons, and the Mac App Store.
+Available on the Chrome Web Store, Firefox Add-ons, and the App Store for iPhone and Mac.
 
 🧩 [Install for Chrome](https://chromewebstore.google.com/detail/antitrend-filter/idonkhogbeapeekaklegfnbcknbpbpin)
 
@@ -18,7 +18,9 @@ Available on the Chrome Web Store, Firefox Add-ons, and the Mac App Store.
 
 📱 [Install for iPhone](https://apps.apple.com/us/app/antitrend-filter/id6781495490)
 
-No account required. Works instantly.
+[Watch the 18-second Safari setup walkthrough](https://www.youtube.com/shorts/CTrCULP-78I)
+
+No account required. On iPhone, enable AntiTrend in Safari and allow access to Google before searching.
 
 ## Launch Status
 
